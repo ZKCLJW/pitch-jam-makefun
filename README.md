@@ -12,6 +12,8 @@ program that writes one four-line game pitch to `/output/entry.txt`.
 
 A lighthouse keeper who trades in the sea's debts: every run deals a new coastline and new debtors, and one creditor carries your choices across runs, so a hundred plays means a hundred different ledgers to settle.
 
+The program checks the pitch before writing it: exactly four lines with the required labels, within 120 words and 800 characters, with the core loop set in the first thirty seconds and the replay line naming what changes every run.
+
 ## Run it
 
 ```sh

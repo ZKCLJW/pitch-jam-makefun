@@ -46,6 +46,12 @@ function validate(text: string): Problem[] {
       problems.push(`line ${i + 1} must start with "${label}"`);
     }
   });
+  if (!/thirty seconds/i.test(lines[2] ?? "")) {
+    problems.push("the core loop must say what the player does in the first thirty seconds");
+  }
+  if (!/each run|every run|new /i.test(lines[3] ?? "")) {
+    problems.push("the replay line must say what makes every run different");
+  }
   return problems;
 }
 
